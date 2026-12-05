@@ -1,17 +1,8 @@
 # Cozy Sort and Block
 
-A casual HTML5 puzzle game that combines sorting with block puzzles and is designed for offline play.
+An offline-friendly mobile HTML5 puzzle game combining item sorting, block puzzles, and cozy room decoration.
 
-## Project overview
+![Cozy Sort and Block gameplay preview](assets/cozy-home-demo.jpg)
 
-- **Platform:** HTML5
-- **Genre:** Casual puzzle
-- **Availability:** No public playable build is linked yet.
-
-## Screenshots
-
-Approved public screenshots are not available yet.
-
----
-
-This repository is a portfolio page only. The commercial game source, production assets, and internal design documents remain private.
+**Platform:** Mobile web / HTML5  
+**Source:** Private. This repository contains a portfolio preview only.
